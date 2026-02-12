@@ -99,72 +99,143 @@ So, now let us see how we write the relational schema.
 Here you can see I have written CUSTID and STARTDATE inside the CARD table. Now 
 you have to map CUSTID from where it comes. That’s it. 
 II. One side has partial participation.
+
 <img width="568" height="223" alt="image" src="https://github.com/user-attachments/assets/1aa8039d-472a-46db-8554-39def75dcfe8" />
+
+
 You can see between the relationship and CARD entity it has total participation. 
 When there is total participation definitely the primary of others comes to this. And also if there are 
 attributes in the relationship it also comes to total participation side. 
 Then you have to map them as below.
+
+
 <img width="360" height="91" alt="image" src="https://github.com/user-attachments/assets/598641d6-8cab-4af0-b5b1-8bf1c5d6f2f6" />
+
+
 III. Both sides have total participation
+
+
 <img width="495" height="207" alt="image" src="https://github.com/user-attachments/assets/979296d3-06a0-4d14-afdf-338354530054" />
+
+
 If both sides have total participation you need to make a new relationship with a suitable name 
 and merge entities and the relationship. 
 Following it shows how we should write the relation.
+
+
 <img width="526" height="32" alt="image" src="https://github.com/user-attachments/assets/9cf39dac-51fc-46d9-b5be-2063b3224d0e" />
+
+
 # 4. Map binary one-to-many relations 
+
+
 <img width="392" height="175" alt="image" src="https://github.com/user-attachments/assets/251515d1-a11f-437e-882d-618961290493" />
+
+
 If it is one-to-many, always to the many side other entities' primary keys and the attributes in the 
 relationship go to the many side. No matter about participation. And then you have to map the primary 
 key. 
+
+
 <img width="447" height="110" alt="image" src="https://github.com/user-attachments/assets/bae2610b-38c6-45d5-a954-f1c035cbf78e" />
+
+
 # 5. Map binary many to many relations. 
+
+
 <img width="512" height="209" alt="image" src="https://github.com/user-attachments/assets/c1b14661-e0e4-4ee2-82cb-c1b55fe59a0c" />
+
+
 If it is many to many relations, you should always make a new relationship with the name of the 
 relationship between the entities. 
 And there you should write both primary keys of the entities and attributes in the relationship and map 
 them to the initials as shown below.
+
+
 <img width="297" height="144" alt="image" src="https://github.com/user-attachments/assets/05ca62de-5152-4f42-afa3-25cd6b983664" />
+
+
 # 6. Map multivalued attributes.
+
+
 <img width="416" height="149" alt="image" src="https://github.com/user-attachments/assets/81443dcc-08f9-4a28-8510-e70143eef676" />
+
+
 If there are multivalued attributes you have to make a new relationship with a suitable name and 
 write the primary key of the entity which belongs to the multivalued attribute and also the name of the 
 multivalued attribute as shown below.
+
+
 <img width="330" height="67" alt="image" src="https://github.com/user-attachments/assets/9ac01b6b-6a13-4e1a-bdf5-8b6d26e518fd" />
+
+
 7. Map N-ary relations. 
 First, let us consider unary relationships. We categorized them into two. 
 I. one-to-one and one to many relations.
+
+
 <img width="453" height="251" alt="image" src="https://github.com/user-attachments/assets/ca295ec9-18c4-4289-bd11-53af8f133a69" />
+
+
 If it is unary and one to one or one to many relations, you do not need to make a new relationship you just 
 want to add a new primary key to the current entity as shown below and map it to the initial. For example, 
 in the above diagram, the employee is supervised by the supervisor. Therefore, we need to make a new 
 primary key as SID and map it to EMPID. Because of SID also an EMPID.
+
+
 <img width="374" height="78" alt="image" src="https://github.com/user-attachments/assets/45a74e17-0440-4b3d-b399-16fb56980e3d" />
 
+
 II. many-to-many relations. 
+
 <img width="335" height="218" alt="image" src="https://github.com/user-attachments/assets/01db9a66-f3e5-4f3e-ab81-b450a4c8aee0" />
+
 If it is unary and many to many relations, you need to make a new relationship with a suitable 
 name. Then you have to give it a proper primary key and it should map to where it comes as shown 
 below. 
+
+
 <img width="461" height="90" alt="image" src="https://github.com/user-attachments/assets/f22b9e25-2e1f-4ce8-ac17-62b5545d5ca6" />
+
+
 <img width="501" height="301" alt="image" src="https://github.com/user-attachments/assets/5bc71924-a893-4443-9bf2-783a097e6908" />
+
+
 There are four ways to draw relational schema for an EER. You have to choose the most 
 suitable one. In the end, I'll give you the guidelines on how to choose the best and most suitable way. 
 First method
+
+
 <img width="329" height="122" alt="image" src="https://github.com/user-attachments/assets/36de145c-571b-425e-9d76-0034505434dc" />
+
+
 Here we write separate relations to all superclass entities and subclass entities. And here we 
 have to write the superclass entities' primary key to all subclass entities and then map them as shown 
 above. Note that we write only the attributes belongs to each entity. 
 Second method
+
+
 <img width="350" height="61" alt="image" src="https://github.com/user-attachments/assets/11558a1a-937a-48ae-88c1-b492d8ba7cb1" />
+
+
 Here we do not write the superclass entity but in each subclass entity, we write all attributes that are 
 in superclass entity.
 Third method 
+
+
 <img width="430" height="33" alt="image" src="https://github.com/user-attachments/assets/aef820eb-75e0-4eda-bd67-8c1e5dce9c5d" />
+
+
 Here we write only the superclass entity and write all the attributes which belong to subclass 
 entities. Specialty in here is that to identify that PERSON is an EMPLOYEE or STUDENT we add a 
 column as PERSONTYPE. After the table creates we can mark as a STUDENT or EMPLOYEE. 
  
 Fourth method
+
+
 <img width="521" height="48" alt="image" src="https://github.com/user-attachments/assets/1a26d47b-c72f-4e6c-89c2-e113c74c2f34" />
+
 # RESULT: 
+
+
 Thus, the database design using conceptual modelling is completed successfully
